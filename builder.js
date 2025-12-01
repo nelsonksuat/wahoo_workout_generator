@@ -12,6 +12,7 @@ function addStep() {
       <select onchange="updateType(${id}, this.value)">
         <option value="SteadyState">SteadyState</option>
         <option value="Intervals">Intervals</option>
+        <option value="Warm up">Warm up</option>
         <option value="CoolDown">CoolDown</option>
       </select>
     </label>
@@ -63,3 +64,4 @@ function downloadPlan() {
   a.download = workoutName + ".plan";
   a.click();
 }
+
