@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Wahoo Workout Builder</title>
+  <style>
+    body { font-family: sans-serif; margin: 20px; }
+    .step { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; }
+    label { display: block; margin-top: 5px; }
+    button { margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+<h1>Wahoo .plan Workout Builder</h1>
+
+<label>Workout Name:
+  <input id="workoutName" type="text" />
+</label>
+
+<div id="steps"></div>
+
+<button onclick="addStep()">Add Step</button>
+<button onclick="downloadPlan()">Download .plan</button>
+
+<script src="builder.js"></script>
+
+</body>
+</html>
